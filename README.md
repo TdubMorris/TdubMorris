@@ -7,7 +7,7 @@ I'm a math nerd who enjoys programming, video games, and programming video games
 Videogame | Celeste
 Color     | Dark Blue
 IDE       | VScode
-Languages | Java/Python
+Languages | Python and Rust
 </pre>
   &nbsp;
 
